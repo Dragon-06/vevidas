@@ -1,0 +1,29 @@
+{
+  "productos": [
+    {
+      "id": 1,
+      "nombre": "Inca Kola 1.5L",
+      "tipo": "gaseosa",
+      "cantidad": 50,
+      "almacen": "Lima Centro",
+      "fechaRegistro": "2025-10-01"
+    },
+    {
+      "id": 2,
+      "nombre": "San Mateo 1L",
+      "tipo": "agua",
+      "cantidad": 30,
+      "almacen": "Surco",
+      "fechaRegistro": "2025-10-02"
+    }
+  ],
+  "movimientos": [
+    {
+      "id": 1,
+      "productoId": 1,
+      "tipoMovimiento": "Entrada",
+      "cantidad": 10,
+      "fechaMovimiento": "2025-10-03"
+    }
+  ]
+}
